@@ -1,0 +1,34 @@
+nohup: ignoring input
+执行快速Lasso分类...
+开始快速Lasso分类...
+数据形状: 训练集 (307507, 872), 测试集 (48744, 872)
+特征数量: 869
+开始并行交叉验证...
+使用 127 个CPU核心进行并行计算
+[Parallel(n_jobs=127)]: Using backend LokyBackend with 127 concurrent workers.
+[Parallel(n_jobs=127)]: Done   2 out of   5 | elapsed:  4.4min remaining:  6.7min
+[Parallel(n_jobs=127)]: Done   3 out of   5 | elapsed:  4.5min remaining:  3.0min
+[Parallel(n_jobs=127)]: Done   5 out of   5 | elapsed:  4.7min finished
+
+==================================================
+快速优化完成！性能摘要:
+平均AUC得分: 0.770381 (±0.001554)
+总耗时大幅减少
+==================================================
+完整AUC得分: 0.770376
+交叉验证预测结果已保存到 lasso_cv_Preds_v0.csv
+快速预测结果已保存
+
+所有处理完成！
+交叉验证预测结果已保存至: data/lasso_cv_Preds_v0.csv
+模型预测结果已保存至: data/lasso_fast_v1.csv
+开始处理第 1 折...
+Fold 1 完成, AUC: 0.771867
+开始处理第 4 折...
+Fold 4 完成, AUC: 0.768833
+开始处理第 5 折...
+Fold 5 完成, AUC: 0.769067
+开始处理第 2 折...
+Fold 2 完成, AUC: 0.769522
+开始处理第 3 折...
+Fold 3 完成, AUC: 0.772617

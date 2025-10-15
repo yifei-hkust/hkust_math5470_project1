@@ -1,0 +1,62 @@
+nohup: ignoring input
+数据类型统计:
+float64    644
+bool       139
+int64       42
+object      11
+Name: count, dtype: int64
+
+Object类型列:
+['CC_NAME_CONTRACT_STATUS_Active_MIN', 'CC_NAME_CONTRACT_STATUS_Active_MAX', 'CC_NAME_CONTRACT_STATUS_Approved_MAX', 'CC_NAME_CONTRACT_STATUS_Completed_MIN', 'CC_NAME_CONTRACT_STATUS_Completed_MAX', 'CC_NAME_CONTRACT_STATUS_Demand_MIN', 'CC_NAME_CONTRACT_STATUS_Demand_MAX', 'CC_NAME_CONTRACT_STATUS_Refused_MAX', 'CC_NAME_CONTRACT_STATUS_Sent proposal_MAX', 'CC_NAME_CONTRACT_STATUS_Signed_MIN', 'CC_NAME_CONTRACT_STATUS_Signed_MAX']
+成功转换列: CC_NAME_CONTRACT_STATUS_Active_MIN
+成功转换列: CC_NAME_CONTRACT_STATUS_Active_MAX
+成功转换列: CC_NAME_CONTRACT_STATUS_Approved_MAX
+成功转换列: CC_NAME_CONTRACT_STATUS_Completed_MIN
+成功转换列: CC_NAME_CONTRACT_STATUS_Completed_MAX
+成功转换列: CC_NAME_CONTRACT_STATUS_Demand_MIN
+成功转换列: CC_NAME_CONTRACT_STATUS_Demand_MAX
+成功转换列: CC_NAME_CONTRACT_STATUS_Refused_MAX
+成功转换列: CC_NAME_CONTRACT_STATUS_Sent proposal_MAX
+成功转换列: CC_NAME_CONTRACT_STATUS_Signed_MIN
+成功转换列: CC_NAME_CONTRACT_STATUS_Signed_MAX
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[3660]	training's auc: 0.916545	training's binary_logloss: 0.186251	valid_1's auc: 0.787029	valid_1's binary_logloss: 0.236961
+Fold  1 AUC : 0.787029
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[2807]	training's auc: 0.896674	training's binary_logloss: 0.196592	valid_1's auc: 0.793853	valid_1's binary_logloss: 0.230334
+Fold  2 AUC : 0.793853
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[2312]	training's auc: 0.882069	training's binary_logloss: 0.202002	valid_1's auc: 0.792224	valid_1's binary_logloss: 0.239443
+Fold  3 AUC : 0.792224
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[2300]	training's auc: 0.883274	training's binary_logloss: 0.201824	valid_1's auc: 0.788793	valid_1's binary_logloss: 0.239768
+Fold  4 AUC : 0.788793
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[3002]	training's auc: 0.901789	training's binary_logloss: 0.194041	valid_1's auc: 0.792405	valid_1's binary_logloss: 0.233656
+Fold  5 AUC : 0.792405
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[2905]	training's auc: 0.89913	training's binary_logloss: 0.194835	valid_1's auc: 0.791554	valid_1's binary_logloss: 0.237509
+Fold  6 AUC : 0.791554
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[1965]	training's auc: 0.872332	training's binary_logloss: 0.206611	valid_1's auc: 0.790533	valid_1's binary_logloss: 0.237393
+Fold  7 AUC : 0.790533
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[2524]	training's auc: 0.888961	training's binary_logloss: 0.199517	valid_1's auc: 0.785327	valid_1's binary_logloss: 0.236289
+Fold  8 AUC : 0.785327
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[3400]	training's auc: 0.910954	training's binary_logloss: 0.189288	valid_1's auc: 0.787809	valid_1's binary_logloss: 0.236707
+Fold  9 AUC : 0.787809
+Training until validation scores don't improve for 200 rounds
+Early stopping, best iteration is:
+[2364]	training's auc: 0.885648	training's binary_logloss: 0.201452	valid_1's auc: 0.79122	valid_1's binary_logloss: 0.235105
+Fold 10 AUC : 0.791220
+Full AUC score 0.790034

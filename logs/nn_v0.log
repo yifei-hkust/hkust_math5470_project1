@@ -1,0 +1,414 @@
+nohup: ignoring input
+Data type statistics:
+float64    644
+bool       139
+int64       42
+object      11
+Name: count, dtype: int64
+
+Object-type columns:
+['CC_NAME_CONTRACT_STATUS_Active_MIN', 'CC_NAME_CONTRACT_STATUS_Active_MAX', 'CC_NAME_CONTRACT_STATUS_Approved_MAX', 'CC_NAME_CONTRACT_STATUS_Completed_MIN', 'CC_NAME_CONTRACT_STATUS_Completed_MAX', 'CC_NAME_CONTRACT_STATUS_Demand_MIN', 'CC_NAME_CONTRACT_STATUS_Demand_MAX', 'CC_NAME_CONTRACT_STATUS_Refused_MAX', 'CC_NAME_CONTRACT_STATUS_Sent proposal_MAX', 'CC_NAME_CONTRACT_STATUS_Signed_MIN', 'CC_NAME_CONTRACT_STATUS_Signed_MAX']
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Active_MIN
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Active_MAX
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Approved_MAX
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Completed_MIN
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Completed_MAX
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Demand_MIN
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Demand_MAX
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Refused_MAX
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Sent proposal_MAX
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Signed_MIN
+Successfully converted column: CC_NAME_CONTRACT_STATUS_Signed_MAX
+
+========== Fold 1/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/nn/modules/linear.py:125: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:180.)
+  return F.linear(input, self.weight, self.bias)
+Epoch 001 | train_loss=0.67447 | val_auc=0.694987
+Epoch 002 | train_loss=0.53612 | val_auc=0.702850
+Epoch 003 | train_loss=0.44971 | val_auc=0.721781
+Epoch 004 | train_loss=0.38268 | val_auc=0.732899
+Epoch 005 | train_loss=0.33580 | val_auc=0.723687
+Epoch 006 | train_loss=0.30369 | val_auc=0.730711
+Epoch 007 | train_loss=0.28751 | val_auc=0.741290
+Epoch 008 | train_loss=0.27671 | val_auc=0.751275
+Epoch 009 | train_loss=0.27014 | val_auc=0.755551
+Epoch 010 | train_loss=0.26589 | val_auc=0.761769
+Epoch 011 | train_loss=0.26240 | val_auc=0.761787
+Epoch 012 | train_loss=0.25913 | val_auc=0.762795
+Epoch 013 | train_loss=0.25629 | val_auc=0.760582
+Epoch 014 | train_loss=0.25486 | val_auc=0.765618
+Epoch 015 | train_loss=0.25296 | val_auc=0.762479
+Epoch 016 | train_loss=0.25064 | val_auc=0.766618
+Epoch 017 | train_loss=0.24914 | val_auc=0.762556
+Epoch 018 | train_loss=0.24732 | val_auc=0.763602
+Epoch 019 | train_loss=0.24499 | val_auc=0.761299
+Epoch 020 | train_loss=0.24245 | val_auc=0.765296
+Epoch 021 | train_loss=0.23858 | val_auc=0.764867
+Epoch 022 | train_loss=0.23550 | val_auc=0.760653
+Epoch 023 | train_loss=0.23123 | val_auc=0.762244
+Epoch 024 | train_loss=0.22910 | val_auc=0.759366
+Epoch 025 | train_loss=0.22410 | val_auc=0.757791
+Epoch 026 | train_loss=0.22111 | val_auc=0.751606
+Epoch 027 | train_loss=0.21760 | val_auc=0.752298
+Epoch 028 | train_loss=0.21592 | val_auc=0.751194
+Epoch 029 | train_loss=0.21076 | val_auc=0.749865
+Epoch 030 | train_loss=0.20804 | val_auc=0.747379
+Epoch 031 | train_loss=0.20631 | val_auc=0.747460
+Early stopping at epoch 31 (best AUC 0.766618)
+Fold  1 AUC : 0.766618
+
+========== Fold 2/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.69917 | val_auc=0.692457
+Epoch 002 | train_loss=0.53137 | val_auc=0.720451
+Epoch 003 | train_loss=0.44266 | val_auc=0.721445
+Epoch 004 | train_loss=0.38701 | val_auc=0.737571
+Epoch 005 | train_loss=0.34934 | val_auc=0.728810
+Epoch 006 | train_loss=0.32410 | val_auc=0.723847
+Epoch 007 | train_loss=0.30596 | val_auc=0.729818
+Epoch 008 | train_loss=0.29459 | val_auc=0.707159
+Epoch 009 | train_loss=0.28699 | val_auc=0.723864
+Epoch 010 | train_loss=0.28264 | val_auc=0.749894
+Epoch 011 | train_loss=0.27990 | val_auc=0.752058
+Epoch 012 | train_loss=0.27741 | val_auc=0.751297
+Epoch 013 | train_loss=0.27440 | val_auc=0.754427
+Epoch 014 | train_loss=0.27212 | val_auc=0.759313
+Epoch 015 | train_loss=0.27045 | val_auc=0.759586
+Epoch 016 | train_loss=0.26901 | val_auc=0.759925
+Epoch 017 | train_loss=0.26774 | val_auc=0.762500
+Epoch 018 | train_loss=0.26569 | val_auc=0.763057
+Epoch 019 | train_loss=0.26346 | val_auc=0.764749
+Epoch 020 | train_loss=0.26115 | val_auc=0.765234
+Epoch 021 | train_loss=0.25977 | val_auc=0.763411
+Epoch 022 | train_loss=0.25903 | val_auc=0.767626
+Epoch 023 | train_loss=0.25773 | val_auc=0.762701
+Epoch 024 | train_loss=0.25789 | val_auc=0.768055
+Epoch 025 | train_loss=0.25557 | val_auc=0.769060
+Epoch 026 | train_loss=0.25336 | val_auc=0.766772
+Epoch 027 | train_loss=0.25237 | val_auc=0.770097
+Epoch 028 | train_loss=0.25118 | val_auc=0.766366
+Epoch 029 | train_loss=0.25041 | val_auc=0.766239
+Epoch 030 | train_loss=0.24821 | val_auc=0.766343
+Epoch 031 | train_loss=0.24762 | val_auc=0.766292
+Epoch 032 | train_loss=0.24399 | val_auc=0.766128
+Epoch 033 | train_loss=0.24266 | val_auc=0.763035
+Epoch 034 | train_loss=0.24034 | val_auc=0.763480
+Epoch 035 | train_loss=0.23695 | val_auc=0.760774
+Epoch 036 | train_loss=0.23472 | val_auc=0.761125
+Epoch 037 | train_loss=0.23335 | val_auc=0.760435
+Epoch 038 | train_loss=0.23188 | val_auc=0.760755
+Epoch 039 | train_loss=0.23107 | val_auc=0.756295
+Epoch 040 | train_loss=0.22884 | val_auc=0.757680
+Epoch 041 | train_loss=0.22716 | val_auc=0.757354
+Epoch 042 | train_loss=0.22593 | val_auc=0.755445
+Early stopping at epoch 42 (best AUC 0.770097)
+Fold  2 AUC : 0.770097
+
+========== Fold 3/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.43019 | val_auc=0.683952
+Epoch 002 | train_loss=0.34631 | val_auc=0.739846
+Epoch 003 | train_loss=0.29754 | val_auc=0.759390
+Epoch 004 | train_loss=0.27388 | val_auc=0.765241
+Epoch 005 | train_loss=0.26295 | val_auc=0.767967
+Epoch 006 | train_loss=0.25667 | val_auc=0.768580
+Epoch 007 | train_loss=0.25277 | val_auc=0.772245
+Epoch 008 | train_loss=0.24989 | val_auc=0.766762
+Epoch 009 | train_loss=0.24653 | val_auc=0.770488
+Epoch 010 | train_loss=0.24415 | val_auc=0.764300
+Epoch 011 | train_loss=0.24159 | val_auc=0.767894
+Epoch 012 | train_loss=0.23685 | val_auc=0.769286
+Epoch 013 | train_loss=0.23203 | val_auc=0.767168
+Epoch 014 | train_loss=0.23019 | val_auc=0.762446
+Epoch 015 | train_loss=0.22606 | val_auc=0.760923
+Epoch 016 | train_loss=0.22119 | val_auc=0.755580
+Epoch 017 | train_loss=0.21763 | val_auc=0.754228
+Epoch 018 | train_loss=0.21573 | val_auc=0.754197
+Epoch 019 | train_loss=0.21307 | val_auc=0.743738
+Epoch 020 | train_loss=0.20936 | val_auc=0.743745
+Epoch 021 | train_loss=0.20671 | val_auc=0.743234
+Epoch 022 | train_loss=0.20516 | val_auc=0.739954
+Early stopping at epoch 22 (best AUC 0.772245)
+Fold  3 AUC : 0.772245
+
+========== Fold 4/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.73150 | val_auc=0.687374
+Epoch 002 | train_loss=0.58045 | val_auc=0.712083
+Epoch 003 | train_loss=0.48760 | val_auc=0.689722
+Epoch 004 | train_loss=0.41686 | val_auc=0.732606
+Epoch 005 | train_loss=0.36516 | val_auc=0.736579
+Epoch 006 | train_loss=0.33085 | val_auc=0.729696
+Epoch 007 | train_loss=0.30747 | val_auc=0.734180
+Epoch 008 | train_loss=0.29506 | val_auc=0.743111
+Epoch 009 | train_loss=0.28672 | val_auc=0.750542
+Epoch 010 | train_loss=0.27963 | val_auc=0.756990
+Epoch 011 | train_loss=0.27565 | val_auc=0.757373
+Epoch 012 | train_loss=0.27137 | val_auc=0.761879
+Epoch 013 | train_loss=0.26771 | val_auc=0.758942
+Epoch 014 | train_loss=0.26641 | val_auc=0.761739
+Epoch 015 | train_loss=0.26318 | val_auc=0.765000
+Epoch 016 | train_loss=0.26061 | val_auc=0.764101
+Epoch 017 | train_loss=0.25967 | val_auc=0.766109
+Epoch 018 | train_loss=0.25709 | val_auc=0.767409
+Epoch 019 | train_loss=0.25547 | val_auc=0.767500
+Epoch 020 | train_loss=0.25396 | val_auc=0.767122
+Epoch 021 | train_loss=0.25196 | val_auc=0.766590
+Epoch 022 | train_loss=0.25070 | val_auc=0.768857
+Epoch 023 | train_loss=0.24796 | val_auc=0.770362
+Epoch 024 | train_loss=0.24589 | val_auc=0.765245
+Epoch 025 | train_loss=0.24375 | val_auc=0.761742
+Epoch 026 | train_loss=0.24147 | val_auc=0.764771
+Epoch 027 | train_loss=0.23865 | val_auc=0.765693
+Epoch 028 | train_loss=0.23378 | val_auc=0.762181
+Epoch 029 | train_loss=0.22912 | val_auc=0.757102
+Epoch 030 | train_loss=0.22601 | val_auc=0.757188
+Epoch 031 | train_loss=0.22306 | val_auc=0.759758
+Epoch 032 | train_loss=0.21831 | val_auc=0.755461
+Epoch 033 | train_loss=0.21537 | val_auc=0.754564
+Epoch 034 | train_loss=0.21227 | val_auc=0.752979
+Epoch 035 | train_loss=0.21072 | val_auc=0.749977
+Epoch 036 | train_loss=0.20735 | val_auc=0.750394
+Epoch 037 | train_loss=0.20509 | val_auc=0.748643
+Epoch 038 | train_loss=0.20320 | val_auc=0.747272
+Early stopping at epoch 38 (best AUC 0.770362)
+Fold  4 AUC : 0.770362
+
+========== Fold 5/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.52707 | val_auc=0.679723
+Epoch 002 | train_loss=0.41729 | val_auc=0.739622
+Epoch 003 | train_loss=0.35552 | val_auc=0.749787
+Epoch 004 | train_loss=0.31780 | val_auc=0.749183
+Epoch 005 | train_loss=0.29567 | val_auc=0.751440
+Epoch 006 | train_loss=0.28069 | val_auc=0.758427
+Epoch 007 | train_loss=0.27066 | val_auc=0.759594
+Epoch 008 | train_loss=0.26452 | val_auc=0.765409
+Epoch 009 | train_loss=0.26042 | val_auc=0.765913
+Epoch 010 | train_loss=0.25584 | val_auc=0.767010
+Epoch 011 | train_loss=0.25344 | val_auc=0.766329
+Epoch 012 | train_loss=0.25064 | val_auc=0.767300
+Epoch 013 | train_loss=0.24697 | val_auc=0.770747
+Epoch 014 | train_loss=0.24464 | val_auc=0.768481
+Epoch 015 | train_loss=0.24267 | val_auc=0.771420
+Epoch 016 | train_loss=0.23984 | val_auc=0.766300
+Epoch 017 | train_loss=0.23784 | val_auc=0.765589
+Epoch 018 | train_loss=0.23430 | val_auc=0.762996
+Epoch 019 | train_loss=0.23158 | val_auc=0.765992
+Epoch 020 | train_loss=0.22600 | val_auc=0.761596
+Epoch 021 | train_loss=0.22121 | val_auc=0.759298
+Epoch 022 | train_loss=0.21862 | val_auc=0.756270
+Epoch 023 | train_loss=0.21545 | val_auc=0.748649
+Epoch 024 | train_loss=0.20957 | val_auc=0.744086
+Epoch 025 | train_loss=0.20643 | val_auc=0.742416
+Epoch 026 | train_loss=0.20373 | val_auc=0.739737
+Epoch 027 | train_loss=0.20105 | val_auc=0.738682
+Epoch 028 | train_loss=0.19650 | val_auc=0.738158
+Epoch 029 | train_loss=0.19454 | val_auc=0.733474
+Epoch 030 | train_loss=0.19218 | val_auc=0.730031
+Early stopping at epoch 30 (best AUC 0.771420)
+Fold  5 AUC : 0.771420
+
+========== Fold 6/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.67996 | val_auc=0.683636
+Epoch 002 | train_loss=0.52664 | val_auc=0.713385
+Epoch 003 | train_loss=0.43081 | val_auc=0.711695
+Epoch 004 | train_loss=0.36952 | val_auc=0.701029
+Epoch 005 | train_loss=0.33184 | val_auc=0.707205
+Epoch 006 | train_loss=0.30870 | val_auc=0.710090
+Epoch 007 | train_loss=0.29767 | val_auc=0.719178
+Epoch 008 | train_loss=0.29072 | val_auc=0.731269
+Epoch 009 | train_loss=0.28675 | val_auc=0.743818
+Epoch 010 | train_loss=0.28409 | val_auc=0.752684
+Epoch 011 | train_loss=0.27885 | val_auc=0.755371
+Epoch 012 | train_loss=0.27642 | val_auc=0.758528
+Epoch 013 | train_loss=0.27324 | val_auc=0.763212
+Epoch 014 | train_loss=0.26976 | val_auc=0.764182
+Epoch 015 | train_loss=0.26699 | val_auc=0.765822
+Epoch 016 | train_loss=0.26392 | val_auc=0.761762
+Epoch 017 | train_loss=0.26220 | val_auc=0.764549
+Epoch 018 | train_loss=0.26027 | val_auc=0.764430
+Epoch 019 | train_loss=0.25728 | val_auc=0.768182
+Epoch 020 | train_loss=0.25426 | val_auc=0.767670
+Epoch 021 | train_loss=0.25233 | val_auc=0.766989
+Epoch 022 | train_loss=0.25027 | val_auc=0.768334
+Epoch 023 | train_loss=0.24792 | val_auc=0.765995
+Epoch 024 | train_loss=0.24577 | val_auc=0.769392
+Epoch 025 | train_loss=0.24406 | val_auc=0.764331
+Epoch 026 | train_loss=0.24220 | val_auc=0.761794
+Epoch 027 | train_loss=0.24114 | val_auc=0.764812
+Epoch 028 | train_loss=0.23874 | val_auc=0.763655
+Epoch 029 | train_loss=0.23430 | val_auc=0.764189
+Epoch 030 | train_loss=0.23135 | val_auc=0.760510
+Epoch 031 | train_loss=0.22945 | val_auc=0.762204
+Epoch 032 | train_loss=0.22733 | val_auc=0.757439
+Epoch 033 | train_loss=0.22498 | val_auc=0.759786
+Epoch 034 | train_loss=0.22212 | val_auc=0.755718
+Epoch 035 | train_loss=0.22058 | val_auc=0.756003
+Epoch 036 | train_loss=0.22008 | val_auc=0.753450
+Epoch 037 | train_loss=0.21766 | val_auc=0.751980
+Epoch 038 | train_loss=0.21659 | val_auc=0.750563
+Epoch 039 | train_loss=0.21519 | val_auc=0.751378
+Early stopping at epoch 39 (best AUC 0.769392)
+Fold  6 AUC : 0.769392
+
+========== Fold 7/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.48094 | val_auc=0.692822
+Epoch 002 | train_loss=0.37670 | val_auc=0.735593
+Epoch 003 | train_loss=0.32240 | val_auc=0.739045
+Epoch 004 | train_loss=0.29484 | val_auc=0.753578
+Epoch 005 | train_loss=0.27871 | val_auc=0.757213
+Epoch 006 | train_loss=0.27064 | val_auc=0.762603
+Epoch 007 | train_loss=0.26561 | val_auc=0.759085
+Epoch 008 | train_loss=0.26125 | val_auc=0.767445
+Epoch 009 | train_loss=0.25799 | val_auc=0.770045
+Epoch 010 | train_loss=0.25491 | val_auc=0.769104
+Epoch 011 | train_loss=0.25143 | val_auc=0.770228
+Epoch 012 | train_loss=0.24927 | val_auc=0.770857
+Epoch 013 | train_loss=0.24662 | val_auc=0.768375
+Epoch 014 | train_loss=0.24359 | val_auc=0.769584
+Epoch 015 | train_loss=0.24110 | val_auc=0.769836
+Epoch 016 | train_loss=0.23782 | val_auc=0.767595
+Epoch 017 | train_loss=0.23268 | val_auc=0.764596
+Epoch 018 | train_loss=0.22849 | val_auc=0.761083
+Epoch 019 | train_loss=0.22587 | val_auc=0.758368
+Epoch 020 | train_loss=0.22333 | val_auc=0.756250
+Epoch 021 | train_loss=0.21717 | val_auc=0.757547
+Epoch 022 | train_loss=0.21381 | val_auc=0.753674
+Epoch 023 | train_loss=0.21152 | val_auc=0.745689
+Epoch 024 | train_loss=0.20836 | val_auc=0.743712
+Epoch 025 | train_loss=0.20472 | val_auc=0.742393
+Epoch 026 | train_loss=0.20269 | val_auc=0.735216
+Epoch 027 | train_loss=0.20040 | val_auc=0.735575
+Early stopping at epoch 27 (best AUC 0.770857)
+Fold  7 AUC : 0.770857
+
+========== Fold 8/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.58613 | val_auc=0.669829
+Epoch 002 | train_loss=0.47916 | val_auc=0.708716
+Epoch 003 | train_loss=0.41189 | val_auc=0.681089
+Epoch 004 | train_loss=0.36021 | val_auc=0.722010
+Epoch 005 | train_loss=0.32414 | val_auc=0.743125
+Epoch 006 | train_loss=0.30090 | val_auc=0.752456
+Epoch 007 | train_loss=0.28745 | val_auc=0.754131
+Epoch 008 | train_loss=0.27782 | val_auc=0.754278
+Epoch 009 | train_loss=0.27167 | val_auc=0.758537
+Epoch 010 | train_loss=0.26623 | val_auc=0.757403
+Epoch 011 | train_loss=0.25998 | val_auc=0.762665
+Epoch 012 | train_loss=0.25478 | val_auc=0.765019
+Epoch 013 | train_loss=0.25040 | val_auc=0.765313
+Epoch 014 | train_loss=0.24601 | val_auc=0.762512
+Epoch 015 | train_loss=0.24234 | val_auc=0.765983
+Epoch 016 | train_loss=0.23995 | val_auc=0.758267
+Epoch 017 | train_loss=0.23762 | val_auc=0.759045
+Epoch 018 | train_loss=0.23403 | val_auc=0.758047
+Epoch 019 | train_loss=0.23129 | val_auc=0.750919
+Epoch 020 | train_loss=0.22557 | val_auc=0.750885
+Epoch 021 | train_loss=0.21969 | val_auc=0.745336
+Epoch 022 | train_loss=0.21722 | val_auc=0.736593
+Epoch 023 | train_loss=0.21453 | val_auc=0.738079
+Epoch 024 | train_loss=0.20912 | val_auc=0.736522
+Epoch 025 | train_loss=0.20517 | val_auc=0.726965
+Epoch 026 | train_loss=0.20243 | val_auc=0.725397
+Epoch 027 | train_loss=0.19951 | val_auc=0.723612
+Epoch 028 | train_loss=0.19649 | val_auc=0.719839
+Epoch 029 | train_loss=0.19422 | val_auc=0.721247
+Epoch 030 | train_loss=0.19230 | val_auc=0.713308
+Early stopping at epoch 30 (best AUC 0.765983)
+Fold  8 AUC : 0.765983
+
+========== Fold 9/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.54956 | val_auc=0.686011
+Epoch 002 | train_loss=0.44688 | val_auc=0.730147
+Epoch 003 | train_loss=0.39538 | val_auc=0.715238
+Epoch 004 | train_loss=0.35894 | val_auc=0.724397
+Epoch 005 | train_loss=0.33354 | val_auc=0.727100
+Epoch 006 | train_loss=0.31485 | val_auc=0.734257
+Epoch 007 | train_loss=0.30156 | val_auc=0.743809
+Epoch 008 | train_loss=0.29069 | val_auc=0.751460
+Epoch 009 | train_loss=0.28373 | val_auc=0.754597
+Epoch 010 | train_loss=0.27812 | val_auc=0.757655
+Epoch 011 | train_loss=0.27338 | val_auc=0.762670
+Epoch 012 | train_loss=0.26970 | val_auc=0.759070
+Epoch 013 | train_loss=0.26684 | val_auc=0.763111
+Epoch 014 | train_loss=0.26452 | val_auc=0.765951
+Epoch 015 | train_loss=0.26213 | val_auc=0.767167
+Epoch 016 | train_loss=0.25961 | val_auc=0.767578
+Epoch 017 | train_loss=0.25713 | val_auc=0.763385
+Epoch 018 | train_loss=0.25457 | val_auc=0.769247
+Epoch 019 | train_loss=0.25175 | val_auc=0.768591
+Epoch 020 | train_loss=0.24895 | val_auc=0.766436
+Epoch 021 | train_loss=0.24586 | val_auc=0.768317
+Epoch 022 | train_loss=0.24151 | val_auc=0.759122
+Epoch 023 | train_loss=0.23560 | val_auc=0.762552
+Epoch 024 | train_loss=0.23202 | val_auc=0.764966
+Epoch 025 | train_loss=0.22880 | val_auc=0.756792
+Epoch 026 | train_loss=0.22570 | val_auc=0.764878
+Epoch 027 | train_loss=0.22013 | val_auc=0.759799
+Epoch 028 | train_loss=0.21676 | val_auc=0.760786
+Epoch 029 | train_loss=0.21316 | val_auc=0.759265
+Epoch 030 | train_loss=0.21030 | val_auc=0.757932
+Epoch 031 | train_loss=0.20680 | val_auc=0.756420
+Epoch 032 | train_loss=0.20399 | val_auc=0.753203
+Epoch 033 | train_loss=0.20230 | val_auc=0.753175
+Early stopping at epoch 33 (best AUC 0.769247)
+Fold  9 AUC : 0.769247
+
+========== Fold 10/10 ==========
+Using 4 GPUs via DataParallel
+/data4/wangyifei_data/wyf_ust/python_env/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Epoch 001 | train_loss=0.57463 | val_auc=0.703491
+Epoch 002 | train_loss=0.45505 | val_auc=0.744455
+Epoch 003 | train_loss=0.37424 | val_auc=0.748226
+Epoch 004 | train_loss=0.32215 | val_auc=0.741567
+Epoch 005 | train_loss=0.29258 | val_auc=0.754739
+Epoch 006 | train_loss=0.27692 | val_auc=0.759746
+Epoch 007 | train_loss=0.26752 | val_auc=0.760546
+Epoch 008 | train_loss=0.26213 | val_auc=0.761541
+Epoch 009 | train_loss=0.25790 | val_auc=0.767508
+Epoch 010 | train_loss=0.25369 | val_auc=0.768712
+Epoch 011 | train_loss=0.25049 | val_auc=0.765320
+Epoch 012 | train_loss=0.24816 | val_auc=0.767878
+Epoch 013 | train_loss=0.24500 | val_auc=0.762615
+Epoch 014 | train_loss=0.24253 | val_auc=0.767684
+Epoch 015 | train_loss=0.23591 | val_auc=0.767162
+Epoch 016 | train_loss=0.23238 | val_auc=0.765584
+Epoch 017 | train_loss=0.22999 | val_auc=0.765799
+Epoch 018 | train_loss=0.22657 | val_auc=0.759560
+Epoch 019 | train_loss=0.22054 | val_auc=0.757075
+Epoch 020 | train_loss=0.21618 | val_auc=0.751402
+Epoch 021 | train_loss=0.21304 | val_auc=0.743521
+Epoch 022 | train_loss=0.21047 | val_auc=0.740899
+Epoch 023 | train_loss=0.20580 | val_auc=0.745668
+Epoch 024 | train_loss=0.20338 | val_auc=0.741601
+Epoch 025 | train_loss=0.20054 | val_auc=0.731425
+Early stopping at epoch 25 (best AUC 0.768712)
+Fold 10 AUC : 0.768712
+
+Full AUC score 0.766486
+Saved test predictions to data/nn_v0.csv
+Saved OOF predictions to data/nn_cv_Preds_v0.csv
